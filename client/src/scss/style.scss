@@ -96,3 +96,15 @@ p {
 		// border-color: (var(--bs-primary));
 	}
 }
+
+.logo {
+	img {
+		transform: scale(1) rotate(0);
+		transition: all 0.2s ease-in-out;
+	}
+	&:hover {
+		img {
+			transform: scale(0.9) rotate(240deg);
+		}
+	}
+}
