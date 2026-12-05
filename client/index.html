@@ -8,27 +8,39 @@
 	</head>
 	<body>
 		<!-- <div id="app"></div> -->
-		<header>
+		<header class="mb-5">
 			<div class="container">
-				<div class="row">
-					<div class="col">
+				<div class="row d-flex align-items-center">
+					<div class="col-2">
 						<a href="#">logo</a>
 					</div>
 
-					<nav class="col">
-						<ul>
-							<li><a href="#">menu 1</a></li>
-							<li><a href="#">menu 2</a></li>
-							<li><a href="#">menu 3</a></li>
-							<li><a href="#">menu 4</a></li>
-							<li><a href="#">menu 5</a></li>
+					<nav class="col-8">
+						<ul class="nav nav-underline justify-content-center">
+							<li class="nav-item">
+								<a class="nav-link active" aria-current="page" href="#"
+									>Active</a
+								>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">Statistics</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">Notes</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">Menu #4</a>
+							</li>
+							<li class="nav-item">
+								<a class="nav-link" href="#">Menu #5</a>
+							</li>
 						</ul>
 					</nav>
 
-					<nav class="col">
-						<ul>
-							<li><a href="#">login</a></li>
-							<li><a href="#">log out</a></li>
+					<nav class="col-2">
+						<ul class="nav d-flex justify-content-center">
+							<li class="nav-item"><a class="nav-link" href="#">login</a></li>
+							<li class="nav-item"><a class="nav-link" href="#">log out</a></li>
 						</ul>
 					</nav>
 				</div>
@@ -36,7 +48,7 @@
 		</header>
 
 		<aside
-			class="position-fixed top-0 start-0 bottom-0 bg-white w-100 w-md-450px position-relative"
+			class="position-fixed top-0 start-0 bottom-0 bg-white w-100 w-md-450px position-relative border-md d-none"
 		>
 			<button
 				type="button"

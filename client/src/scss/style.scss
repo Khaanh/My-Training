@@ -88,4 +88,9 @@ p {
 	.w-md-450px {
 		width: 450px !important;
 	}
+
+	.border-md {
+		border-right: 2px;
+		// border-color: (var(--bs-primary));
+	}
 }
