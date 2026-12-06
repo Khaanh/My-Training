@@ -24,10 +24,14 @@
 	.m-width-160px {
 		max-width: max-content;
 	}
+
+	.m-width-450px {
+		max-width: 450px !important;
+	}
 }
 
 /* =====================
-	Position: top/right/left/bottom
+	Position: top/ right/ left/ bottom
 ===================== */
 .top-25 {
 	top: 25%;
