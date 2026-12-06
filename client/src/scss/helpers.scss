@@ -1,0 +1,27 @@
+/* =========================
+	Scroll-x on mobile view
+========================= */
+.scroll-x-mobile {
+	flex-wrap: nowrap;
+	overflow-x: scroll;
+}
+
+@media (min-width: 768px) {
+	.scroll-x-mobile {
+		flex-wrap: unset;
+		overflow-x: auto;
+	}
+}
+
+/* =====================
+	Max-width
+===================== */
+.m-width-190px {
+	max-width: 190px;
+}
+
+@media (min-width: 768px) {
+	.m-width-190px {
+		max-width: max-content;
+	}
+}

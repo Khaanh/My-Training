@@ -1,0 +1,17 @@
+/* =====================
+	Display block
+===================== */
+@media (min-width: 768px) {
+	.d-block-mob {
+		display: block !important;
+	}
+}
+
+/* =====================
+	flex-start
+===================== */
+@media (min-width: 768px) {
+	.flex-start {
+		justify-content: flex-start !important;
+	}
+}

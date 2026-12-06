@@ -23,8 +23,10 @@
 						</a>
 					</div>
 
-					<nav class="col-8">
-						<ul class="nav nav-underline justify-content-center">
+					<nav class="col-8 d-flex justify-content-center">
+						<ul
+							class="nav nav-underline justify-content-start scroll-x-mobile m-width-190px"
+						>
 							<li class="nav-item">
 								<a class="nav-link active" aria-current="page" href="#"
 									>Active</a
@@ -37,18 +39,28 @@
 								<a class="nav-link" href="#">Notes</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link" href="#">Menu #4</a>
+								<a class="nav-link" href="#">Menu</a>
 							</li>
 							<li class="nav-item">
-								<a class="nav-link" href="#">Menu #5</a>
+								<a class="nav-link" href="#">Menu</a>
 							</li>
 						</ul>
 					</nav>
 
 					<nav class="col-2">
-						<ul class="nav d-flex justify-content-center">
-							<li class="nav-item"><a class="nav-link" href="#">login</a></li>
-							<li class="nav-item"><a class="nav-link" href="#">log out</a></li>
+						<ul class="nav d-flex justify-content-end">
+							<li class="nav-item d-flex align-items-center">
+								<i class="bi bi-person-check fs-3"></i>
+								<a class="nav-link py-0 px-2 fs-7 d-none d-block-mob" href="#"
+									>Login</a
+								>
+							</li>
+							<li class="nav-item d-flex align-items-center">
+								<i class="bi bi-box-arrow-left fs-3"></i>
+								<a class="nav-link py-0 px-2 fs-7 d-none d-block-mob" href="#"
+									>Log out</a
+								>
+							</li>
 						</ul>
 					</nav>
 				</div>
@@ -56,7 +68,7 @@
 		</header>
 
 		<aside
-			class="position-fixed top-0 start-0 bottom-0 bg-white w-100 w-md-450px position-relative border-md"
+			class="position-fixed top-0 start-0 bottom-0 bg-white w-100 w-md-450px position-relative border-md d-none"
 		>
 			<button
 				type="button"
