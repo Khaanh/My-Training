@@ -16,12 +16,19 @@
 /* =====================
 	Max-width
 ===================== */
-.m-width-190px {
-	max-width: 190px;
+.m-width-160px {
+	max-width: 160px;
 }
 
 @media (min-width: 768px) {
-	.m-width-190px {
+	.m-width-160px {
 		max-width: max-content;
 	}
+}
+
+/* =====================
+	Position: top/right/left/bottom
+===================== */
+.top-25 {
+	top: 25%;
 }
