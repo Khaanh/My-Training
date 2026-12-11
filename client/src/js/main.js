@@ -11,7 +11,18 @@ import { setupCounter } from "./counter.js";
 // setupCounter(document.querySelector("#counter"));
 const btnActivityMenu = document.querySelector("#js-btnActivityMenu");
 const asideActivityEl = document.querySelector("#js-asideActivityEl");
+const childEl = [];
 
-btnActivityMenu.addEventListener("click", () => {
-	asideActivityEl.classList.remove("top-100");
+for (const child of btnActivityMenu.children) {
+	childEl.push(child);
+	// console.log(child);
+	console.log(childEl);
+}
+
+btnActivityMenu.addEventListener("click", function (e) {
+	this.classList.toggle("is-active")
+		? asideActivityEl.classList.replace("top-100", "top-0")
+		: asideActivityEl.classList.replace("top-0", "top-100");
+
+	// console.log(this);
 });
