@@ -11,3 +11,15 @@ import { setupCounter } from "./counter.js";
 
 // setupCounter(document.querySelector("#counter"));
 initActivityMenu();
+
+const formsContainer = document.querySelector("#js-formsContainer");
+formsContainer.addEventListener("click", (e) => {
+	const button = e.target.closest("button[data-action]");
+
+	if (!button) return;
+
+	const input = button.closest("form").querySelector("input");
+	console.log(input);
+
+	// console.log(val);
+});
