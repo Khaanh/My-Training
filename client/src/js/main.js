@@ -11,15 +11,35 @@ import { setupCounter } from "./counter.js";
 
 // setupCounter(document.querySelector("#counter"));
 initActivityMenu();
+let counter = 0;
 
 const formsContainer = document.querySelector("#js-formsContainer");
 formsContainer.addEventListener("click", (e) => {
 	const button = e.target.closest("button[data-action]");
-
 	if (!button) return;
 
 	const input = button.closest("form").querySelector("input");
-	console.log(input);
+	const counterEl = button.closest("form").querySelector(".js-counter");
 
-	// console.log(val);
+	switch (button.dataset.action) {
+		case "plus":
+			counter++;
+			counterEl.textContent = counter;
+			counterEl.dataset.count = `${counter}`;
+			break;
+
+		case "minus":
+			counter--;
+			counterEl.textContent = counter;
+			counterEl.dataset.count = `${counter}`;
+			break;
+
+		case "save":
+			console.log("save");
+			counterEl.dataset.count = `${counter}`;
+			break;
+
+		default:
+			console.log("default");
+	}
 });
