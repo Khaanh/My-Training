@@ -34,6 +34,7 @@ formsContainer.addEventListener("click", (e) => {
 			break;
 
 		case "minus":
+			if (!counter) return;
 			counter--;
 			counterEl.textContent = counter;
 			counterEl.dataset.count = `${counter}`;
