@@ -14,6 +14,11 @@ initActivityMenu();
 let counter = 0;
 
 const formsContainer = document.querySelector("#js-formsContainer");
+// initial focus in first input
+formsContainer.querySelector("form").querySelector("input").focus();
+
+console.log(formsContainer.querySelector("form").querySelector("input"));
+
 formsContainer.addEventListener("click", (e) => {
 	const button = e.target.closest("button[data-action]");
 	if (!button) return;
