@@ -1,5 +1,6 @@
 import "../scss/style.scss";
 import * as bootstrap from "bootstrap";
+import { initActivityMenu } from "./activityMenu.js";
 
 // import heroImg from "./assets/hero.png";
 // import javascriptLogo from './assets/javascript.svg'
@@ -9,20 +10,48 @@ import { setupCounter } from "./counter.js";
 // document.querySelector("#app").innerHTML = ``;
 
 // setupCounter(document.querySelector("#counter"));
-const btnActivityMenu = document.querySelector("#js-btnActivityMenu");
-const asideActivityEl = document.querySelector("#js-asideActivityEl");
-const childEl = [];
+initActivityMenu();
+let counter = 0;
 
-for (const child of btnActivityMenu.children) {
-	childEl.push(child);
-	// console.log(child);
-	console.log(childEl);
-}
+const formsContainer = document.querySelector("#js-formsContainer");
+// initial focus in first input
+formsContainer.querySelector("form").querySelector("input").focus();
 
-btnActivityMenu.addEventListener("click", function (e) {
-	this.classList.toggle("is-active")
-		? asideActivityEl.classList.replace("top-100", "top-0")
-		: asideActivityEl.classList.replace("top-0", "top-100");
+formsContainer.addEventListener("click", (e) => {
+	const button = e.target.closest("button[data-action]");
+	if (!button) return;
 
-	// console.log(this);
+	const input = button.closest("form").querySelector("input");
+	const counterEl = button.closest("form").querySelector(".js-counter");
+
+	switch (button.dataset.action) {
+		case "plus":
+			counter++;
+			counterEl.textContent = counter;
+			counterEl.dataset.count = `${counter}`;
+			break;
+
+		case "minus":
+			if (!counter) return;
+			counter--;
+			counterEl.textContent = counter;
+			counterEl.dataset.count = `${counter}`;
+			break;
+
+		case "save":
+			if (counterEl.dataset.count) {
+				counterEl.dataset.count += Number(input.value);
+				counterEl.textContent = Number(input.value);
+				console.log("if");
+			} else {
+				counterEl.dataset.count = Number(input.value);
+				counterEl.textContent = Number(input.value);
+				console.log("else");
+			}
+
+			break;
+
+		default:
+			break;
+	}
 });

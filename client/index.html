@@ -109,23 +109,37 @@
 				<i class="bi bi-x-lg"></i>
 			</button>
 
-			<div>
+			<div id="js-formsContainer">
 				<form
 					class="d-flex flex-column align-items-center justify-content-center mb-5"
 				>
 					<div class="mb-2 d-flex justify-content-center align-items-end">
-						<button type="button" class="btn btn-primary fs-5 btn-sm-48">
+						<button
+							type="button"
+							data-action="plus"
+							class="btn btn-primary fs-5 btn-sm-48"
+						>
 							+
 						</button>
 						<label class="form-label my-0 mx-2">
-							<p class="text-center fs-4 mb-2">Pull ups: <span></span></p>
+							<p class="text-center fs-4 mb-2">
+								Pull ups: <span class="js-counter">0</span>
+							</p>
 							<input type="number" class="form-control" />
 						</label>
-						<button type="button" class="btn btn-primary fs-5 btn-sm-48">
+						<button
+							type="button"
+							data-action="minus"
+							class="btn btn-primary fs-5 btn-sm-48"
+						>
 							-
 						</button>
 					</div>
-					<button type="button" class="btn btn-primary btn-lg fs-5">
+					<button
+						type="button"
+						data-action="save"
+						class="btn btn-primary btn-lg fs-5"
+					>
 						Save
 					</button>
 				</form>
