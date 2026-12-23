@@ -8,12 +8,21 @@ import { initActivityMenu } from "./activityMenu.js";
 import { setupCounter } from "./counter.js";
 
 // document.querySelector("#app").innerHTML = ``;
+let generatedId = new Date().toISOString();
+console.log(new Date().getMilliseconds());
+
+console.log(generatedId);
+
+/**
+ * toISOString - what is the method?
+ */
 
 // setupCounter(document.querySelector("#counter"));
 initActivityMenu();
 let counter = 0;
 
 const formsContainer = document.querySelector("#js-formsContainer");
+formsContainer.setAttribute("data-id", generatedId);
 // initial focus in first input
 formsContainer.querySelector("form").querySelector("input").focus();
 
