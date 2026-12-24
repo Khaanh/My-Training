@@ -7,22 +7,15 @@ import { initActivityMenu } from "./activityMenu.js";
 // import viteLogo from './assets/vite.svg'
 import { setupCounter } from "./counter.js";
 
-// document.querySelector("#app").innerHTML = ``;
-let generatedId = new Date().toISOString();
-console.log(new Date().getMilliseconds());
+let generatedId = Math.floor(Math.random() * 100) + Date.now();
 
-console.log(generatedId);
-
-/**
- * toISOString - what is the method?
- */
-
-// setupCounter(document.querySelector("#counter"));
 initActivityMenu();
 let counter = 0;
 
 const formsContainer = document.querySelector("#js-formsContainer");
-formsContainer.setAttribute("data-id", generatedId);
+
+// add id to first form
+formsContainer.querySelector("form").setAttribute("data-id", generatedId);
 // initial focus in first input
 formsContainer.querySelector("form").querySelector("input").focus();
 
