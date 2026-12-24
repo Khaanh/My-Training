@@ -1,21 +1,22 @@
 import "../scss/style.scss";
 import * as bootstrap from "bootstrap";
 import { initActivityMenu } from "./activityMenu.js";
+import { generateId } from "./generateId.js";
 
 // import heroImg from "./assets/hero.png";
 // import javascriptLogo from './assets/javascript.svg'
 // import viteLogo from './assets/vite.svg'
 import { setupCounter } from "./counter.js";
 
-let generatedId = Math.floor(Math.random() * 100) + Date.now();
+// let generatedId = Math.floor(Math.random() * 100) + Date.now();
 
 initActivityMenu();
 let counter = 0;
 
 const formsContainer = document.querySelector("#js-formsContainer");
 
-// add id to first form
-formsContainer.querySelector("form").setAttribute("data-id", generatedId);
+// add initial id to first form
+formsContainer.querySelector("form").setAttribute("data-id", generateId());
 // initial focus in first input
 formsContainer.querySelector("form").querySelector("input").focus();
 
